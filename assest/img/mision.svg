@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 576 576">
+  <defs>
+    <style>
+      .cls-1{fill:#003a4d}
+      .cls-2{fill:#af9b48;stroke:#af9b48;stroke-width:9;stroke-miterlimit:10}
+      .cls-3{fill:#ffffff;stroke:#003a4d;stroke-width:9;stroke-miterlimit:10}
+      .cls-4{fill:#af9b48;stroke:#003a4d;stroke-width:9;stroke-miterlimit:10}
+      .cls-5{fill:#005c7b;stroke:#ffffff;stroke-width:3;stroke-miterlimit:10}
+      .cls-6{fill:#003a4d;stroke:#ffffff;stroke-width:9;stroke-miterlimit:10}
+      .cls-7{fill:#af9b48;stroke:#005c7b;stroke-width:3;stroke-miterlimit:10}
+    </style>
+  </defs>
+  <title>Artboard 1</title>
+  <g id="Layer_1">
+    <circle class="st2 cls-1" cx="287.995" cy="288" r="280.5"/>
+    <g>
+      <circle class="st2 cls-2" cx="251.465" cy="312.768" r="159.81"/>
+      <circle class="st0 cls-3" cx="251.465" cy="312.768" r="120.2"/>
+      <circle class="st2 cls-4" cx="251.465" cy="312.768" r="81.16"/>
+      <circle class="st0 cls-3" cx="251.465" cy="312.768" r="37.9"/>
+      <path class="st2 cls-5" d="M362.15 214.453 L419.305 105.219 C420.957 102.062 425.743 103.343 425.598 106.903 L423.335 162.25 C423.262 164.018 424.583 165.535 426.344 165.708 L481.321 171.108 C484.865 171.457 485.474 176.37 482.122 177.573 L366.235 219.142 C363.373 220.169 360.741 217.147 362.15 214.453 Z"/>
+      <circle class="st0 cls-6" cx="251.465" cy="312.768" r="13.403"/>
+      <path class="st0 cls-7" d="M252.256 312.808 L457.476 127.294 C459.952 125.055 463.774 125.245 466.017 127.718 L469.806 131.897 C472.031 134.35 471.721 138.173 469.131 140.236 L252.374 312.942 C252.282 313.014 252.169 312.885 252.256 312.808 Z"/>
+    </g>
+  </g>
+</svg>

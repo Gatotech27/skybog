@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <link rel="icon" type="image/png" href="./assest/img/favicon.png">
+    <link rel="stylesheet" href="./estilos.css">
+    <title>ADN Skybog | Skybog – Relentless glory</title>
+</head>
+<body class="site-body">
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-navigation" aria-label="Navegación principal" class="primary-navigation">
+            <a href="./index.html">Inicio</a>
+            <a href="./index-nosotros.html" aria-current="page">ADN Skybog</a>
+            <a href="./index-equipo.html">Nuestro equipo</a>
+            <div class="project-nav-item">
+                <button class="project-nav-toggle" type="button" aria-expanded="false" aria-controls="project-navigation-menu">
+                    Proyectos
+                </button>
+                <div class="project-nav-menu" id="project-navigation-menu" hidden>
+                    <a href="./index-proyecto.html">Vortex</a>
+                    <a href="./index-galeria.html">Galería</a>
+                </div>
+            </div>
+            <a href="./index-contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <main>
+<section id="nosotros" class="section about-section">
+            <div class="about-tabs">
+                <div class="about-tab-controls" role="tablist" aria-label="Elementos del ADN Skybog">
+                    <div class="section-heading about-orbit-heading">
+                        <button class="about-tab about-tab--presentation about-presentation-title eyebrow is-active" id="adn-tab-presentacion" data-tab="presentation" type="button" role="tab" aria-label="Quiénes somos" aria-selected="true" aria-controls="adn-panel-presentacion" tabindex="0">
+                            <span class="about-presentation-content"><img src="./assest/img/isotipo-skybog.png" alt="" aria-hidden="true"><span>Quiénes somos</span></span>
+                        </button>
+                        <h2>ADN <span class="brand-name">Skybog</span></h2>
+                    </div>
+                    <div class="about-tab-orbit-window">
+                        <div class="about-tab-orbit">
+                            <svg class="about-diagram-lines" viewBox="0 0 680 680" aria-hidden="true">
+                                <circle class="about-orbit-semicircle" cx="0" cy="340" r="320"></circle>
+                            </svg>
+                            <button class="about-tab about-tab--mission" id="adn-tab-mision-1" data-tab="mission" data-slot="0" type="button" role="tab" aria-label="Misión" aria-selected="false" aria-controls="adn-panel-mision" tabindex="-1">
+                                <span class="about-tab-content"><img src="./assest/img/mision.svg" alt="" aria-hidden="true"><span>Misión</span></span>
+                            </button>
+                            <button class="about-tab about-tab--purpose" id="adn-tab-objeto-1" data-tab="purpose" data-slot="1" type="button" role="tab" aria-label="Objeto social" aria-selected="false" aria-controls="adn-panel-objeto" tabindex="-1">
+                                <span class="about-tab-content"><img src="./assest/img/objeto social.svg" alt="" aria-hidden="true"><span>Objeto social</span></span>
+                            </button>
+                            <button class="about-tab about-tab--vision" id="adn-tab-vision-1" data-tab="vision" data-slot="2" type="button" role="tab" aria-label="Visión" aria-selected="false" aria-controls="adn-panel-vision" tabindex="-1">
+                                <span class="about-tab-content"><img src="./assest/img/vision.svg" alt="" aria-hidden="true"><span>Visión</span></span>
+                            </button>
+                            <button class="about-tab about-tab--mission" id="adn-tab-mision-2" data-tab="mission" data-slot="3" type="button" role="tab" aria-label="Misión" aria-selected="false" aria-controls="adn-panel-mision" tabindex="-1">
+                                <span class="about-tab-content"><img src="./assest/img/mision.svg" alt="" aria-hidden="true"><span>Misión</span></span>
+                            </button>
+                            <button class="about-tab about-tab--purpose" id="adn-tab-objeto-2" data-tab="purpose" data-slot="4" type="button" role="tab" aria-label="Objeto social" aria-selected="false" aria-controls="adn-panel-objeto" tabindex="-1">
+                                <span class="about-tab-content"><img src="./assest/img/objeto social.svg" alt="" aria-hidden="true"><span>Objeto social</span></span>
+                            </button>
+                            <button class="about-tab about-tab--vision" id="adn-tab-vision-2" data-tab="vision" data-slot="5" type="button" role="tab" aria-label="Visión" aria-selected="false" aria-controls="adn-panel-vision" tabindex="-1">
+                                <span class="about-tab-content"><img src="./assest/img/vision.svg" alt="" aria-hidden="true"><span>Visión</span></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <ul class="about-grid about-tab-panels">
+                    <li class="about-card about-tab-panel" id="adn-panel-mision" role="tabpanel" aria-labelledby="adn-tab-mision-1" tabindex="0">
+                        <h3>Misión</h3>
+                        <p>Transformar ideas audaces en producciones audiovisuales excepcionales que cautiven, inspiren y generen resultados medibles para marcas con visión de futuro global.</p>
+                    </li>
+                    <li class="about-card about-tab-panel" id="adn-panel-vision" role="tabpanel" aria-labelledby="adn-tab-vision-1" tabindex="0">
+                        <h3>Visión</h3>
+                        <p>Convertirnos en el estudio referente de producción multimedia en Latinoamérica, reconocido por redefinir los estándares de narrativa visual y cinematografía de marca.</p>
+                    </li>
+                    <li class="about-card about-tab-panel" id="adn-panel-objeto" role="tabpanel" aria-labelledby="adn-tab-objeto-1" tabindex="0">
+                        <h3>Objeto social</h3>
+                        <p>Proporcionar consultoría creativa, diseño multimedia integrado, y producción de contenido de alta gama tecnológica, sirviendo como el puente definitivo entre el arte y la comunicación comercial.</p>
+                    </li>
+                    <li class="about-card about-tab-panel" id="adn-panel-presentacion" role="tabpanel" aria-labelledby="adn-tab-presentacion" tabindex="0">
+                        <h3>Quiénes somos?</h3>
+                        <p>Skybog es una productora audiovisual y estudio creativo que transforma ideas en historias visuales para conectar marcas con sus audiencias. Integramos consultoría, diseño multimedia y producción con tecnología para crear contenidos que inspiran y generan impacto, mientras impulsamos nuevas formas de narrar en Latinoamérica.</p>
+                    </li>
+                </ul>
+            </div>
+            <a class="enlace-boton brand-manual-link" href="./assets/SKYBOG%20MANUAL.pdf" target="_blank" rel="noopener">Ver manual de marca <span aria-hidden="true"></span></a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <a class="wordmark" href="./index.html"><img class="brand-symbol" src="./assest/img/isotipo-skybog.png" alt="" aria-hidden="true">Skybog</a>
+        <p>© 2026 Skybog. Todos los derechos reservados.</p>
+    </footer>
+    <script src="./animaciones.js" defer></script>
+</body>
+</html>

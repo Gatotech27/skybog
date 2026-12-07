@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <link rel="icon" type="image/png" href="./assest/img/favicon.png">
+    <link rel="stylesheet" href="./estilos.css">
+    <title>Galería | Skybog – Relentless glory</title>
+</head>
+<body class="site-body">
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-navigation" aria-label="Navegación principal" class="primary-navigation">
+            <a href="./index.html">Inicio</a>
+            <a href="./index-nosotros.html">ADN Skybog</a>
+            <a href="./index-equipo.html">Nuestro equipo</a>
+            <div class="project-nav-item is-current">
+                <button class="project-nav-toggle" type="button" aria-expanded="false" aria-controls="project-navigation-menu">
+                    Proyectos
+                </button>
+                <div class="project-nav-menu" id="project-navigation-menu" hidden>
+                    <a href="./index-proyecto.html">Vortex</a>
+                    <a href="./index-galeria.html" aria-current="page">Galería</a>
+                </div>
+            </div>
+            <a href="./index-contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <section class="video-gallery-section" aria-labelledby="gallery-title">
+            <header class="section-heading video-gallery-heading">
+                <h1 id="gallery-title">Galería</h1>
+            </header>
+            <section class="video-gallery-featured" data-video-feature aria-labelledby="video-feature-title">
+                <img class="video-gallery-featured-image" src="./videos/miniaturas/autobiografia.jpg" alt="" aria-hidden="true" data-feature-image>
+                <div class="video-gallery-featured-copy">
+                    <h2 id="video-feature-title" data-feature-title>Autobiografía</h2>
+                    <p data-feature-description>Una pieza autobiográfica de tono crudo e introspectivo.</p>
+                </div>
+                <div class="video-gallery-featured-actions">
+                    <button class="video-gallery-featured-button video-gallery-featured-button--primary" type="button" data-feature-play>Ver ahora</button>
+                </div>
+                <div class="video-gallery-featured-navigation" aria-label="Navegar proyectos destacados">
+                    <button type="button" data-feature-previous aria-label="Proyecto destacado anterior">‹</button>
+                    <button type="button" data-feature-next aria-label="Siguiente proyecto destacado">›</button>
+                </div>
+                <div class="video-gallery-featured-indicators" role="group" aria-label="Seleccionar proyecto destacado">
+                    <button type="button" data-feature-slide aria-label="Mostrar Autobiografía" aria-pressed="true"></button>
+                    <button type="button" data-feature-slide aria-label="Mostrar Japón audiovisual" aria-pressed="false"></button>
+                    <button type="button" data-feature-slide aria-label="Mostrar El mundo no me suelta, pero ahí sigo" aria-pressed="false"></button>
+                </div>
+            </section>
+            <header class="video-gallery-list-heading" id="video-gallery-grid">
+                <h2>Todos los videos</h2>
+            </header>
+            <div class="video-gallery-grid">
+                <article class="video-gallery-card" id="video-autobiografia" data-video-src="./videos/autobiografia.mp4">
+                    <button class="video-gallery-card-media" type="button" data-video-open aria-label="Reproducir video: Autobiografía">
+                        <img src="./videos/miniaturas/autobiografia.jpg" alt="" loading="lazy" decoding="async">
+                        <span class="video-gallery-card-play" aria-hidden="true">▶</span>
+                    </button>
+                    <div class="video-gallery-card-content">
+                        <h2>Autobiografía</h2>
+                        <p>Una pieza autobiográfica de tono crudo e introspectivo.</p>
+                    </div>
+                </article>
+                <article class="video-gallery-card" id="video-infografia-japon" data-video-src="./videos/infografia-japon.mp4">
+                    <button class="video-gallery-card-media" type="button" data-video-open aria-label="Reproducir video: Japón audiovisual">
+                        <img src="./videos/miniaturas/infografia-japon.jpg" alt="" loading="lazy" decoding="async">
+                        <span class="video-gallery-card-play" aria-hidden="true">▶</span>
+                    </button>
+                    <div class="video-gallery-card-content">
+                        <h2>Japón audiovisual</h2>
+                        <p>Un recorrido por Japón a través de su impacto cultural.</p>
+                    </div>
+                </article>
+                <article class="video-gallery-card" id="video-el-mundo-no-me-suelta" data-video-src="./videos/el-mundo-no-me-suelta-final.mp4">
+                    <button class="video-gallery-card-media" type="button" data-video-open aria-label="Reproducir video: El mundo no me suelta, pero ahí sigo">
+                        <img src="./videos/miniaturas/el-mundo-no-me-suelta-final.jpg" alt="" loading="lazy" decoding="async">
+                        <span class="video-gallery-card-play" aria-hidden="true">▶</span>
+                    </button>
+                    <div class="video-gallery-card-content">
+                        <h2>El mundo no me suelta, pero ahí sigo</h2>
+                        <p>Recorrido autobiográfico con tintes irónicos y sarcásticos.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <dialog class="video-player-dialog" data-video-dialog aria-labelledby="video-player-title">
+            <header class="video-player-dialog-header">
+                <h2 id="video-player-title" data-video-player-title></h2>
+                <button class="video-player-dialog-close" type="button" data-video-close aria-label="Cerrar reproductor">×</button>
+            </header>
+            <video class="video-player-dialog-video" controls playsinline preload="none" data-video-player></video>
+        </dialog>
+    </main>
+    <footer class="site-footer">
+        <a class="wordmark" href="./index.html"><img class="brand-symbol" src="./assest/img/isotipo-skybog.png" alt="" aria-hidden="true">Skybog</a>
+        <p>© 2026 Skybog. Todos los derechos reservados.</p>
+    </footer>
+    <script src="./animaciones.js" defer></script>
+</body>
+</html>

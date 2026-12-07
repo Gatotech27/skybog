@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <link rel="icon" type="image/png" href="./assest/img/favicon.png">
+    <link rel="stylesheet" href="./estilos.css">
+    <title>Proyectos | Skybog  Relentless glory</title>
+</head>
+<body class="site-body">
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-navigation" aria-label="Navegación principal" class="primary-navigation">
+            <a href="./index.html">Inicio</a>
+            <a href="./index-nosotros.html">ADN Skybog</a>
+            <a href="./index-equipo.html">Nuestro equipo</a>
+            <div class="project-nav-item is-current">
+                <button class="project-nav-toggle" type="button" aria-expanded="false" aria-controls="project-navigation-menu">
+                    Proyectos
+                </button>
+                <div class="project-nav-menu" id="project-navigation-menu" hidden>
+                    <a href="./index-proyecto.html" aria-current="page">Vortex</a>
+                    <a href="./index-galeria.html">Galería</a>
+                </div>
+            </div>
+            <a href="./index-contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <main>
+<section id="proyecto" class="section seccion-cta seccion-vortex" aria-labelledby="titulo-vortexico">
+            <h2 class="titulo-proyecto">Proyecto: Vortex </h2>
+            <div class="contenido-vortex">
+                <h2 id="titulo-vortexico"><img class="logo-vortexico" src="./assest/img/vortexico.svg" alt="Vortexico"></h2>
+                <div class="detalles-vortex">
+                    <p class="texto-vortex texto-vortex-intro"><strong>Un primer paso hacia una vida más sana</strong></p>
+                    <p class="texto-vortex">Vortex es una academia de artes marciales mixtas (MMA) ubicada en Madrid, Cundinamarca. Nuestro proyecto busca fomentar el deporte entre los jóvenes e inculcarles el hábito de la actividad física, como una alternativa sana frente a los vicios y los malos pasos.<br><br>
+                    Creemos que las MMA pueden ser ese primer paso hacia una vida más sana, y queremos que más personas conozcan este mundo y se interesen por él. Te invitamos a dar ese primer paso con nosotros.</p>
+                    <div class="accion-vortex">
+                        <span class="aviso-vortex">Para conocer más <span class="aviso-vortex-flecha" aria-hidden="true">➜</span></span>
+                        <button id="pagina-vortex" class="enlace-boton" type="button">Ir a Vortex <span aria-hidden="true"></span></button>
+                    </div>
+                </div>
+            </div>
+            <div class="galerias-vortex">
+                <section class="galeria-vortex" role="group" aria-label="Mini galería Spot Vortex">
+                    <h3><span class="galeria-vortex-titulo-acento">Spot:</span> Proyéctate</h3>
+                    <div class="elementos-galeria-vortex" data-vortex-gallery>
+                        <img class="is-active" src="./miniaturas-vortex/spot-vortex-01.jpg" alt="Fotograma 1 del spot de Vortex" loading="lazy" decoding="async">
+                        <img aria-hidden="true" src="./miniaturas-vortex/spot-vortex-02.jpg" alt="Fotograma 2 del spot de Vortex" loading="lazy" decoding="async">
+                        <img aria-hidden="true" src="./miniaturas-vortex/spot-vortex-03.jpg" alt="Fotograma 3 del spot de Vortex" loading="lazy" decoding="async">
+                    </div>
+                    <div class="controles-galeria-vortex">
+                        <button type="button" data-gallery-prev aria-label="Imagen anterior de Spot Vortex">←</button>
+                        <div class="indicadores-galeria-vortex" role="group" aria-label="Seleccionar foto de Spot Vortex">
+                            <button type="button" data-gallery-slide aria-label="Mostrar foto 1 de Spot Vortex" aria-pressed="true"></button>
+                            <button type="button" data-gallery-slide aria-label="Mostrar foto 2 de Spot Vortex" aria-pressed="false"></button>
+                            <button type="button" data-gallery-slide aria-label="Mostrar foto 3 de Spot Vortex" aria-pressed="false"></button>
+                        </div>
+                        <button type="button" data-gallery-next aria-label="Imagen siguiente de Spot Vortex">→</button>
+                    </div>
+                </section>
+                <section class="galeria-vortex" role="group" aria-label="Mini galería Audiovisual Vortex">
+                    <h3><span class="galeria-vortex-titulo-acento">Micro documental:</span> Voces de campeones</h3>
+                    <div class="elementos-galeria-vortex" data-vortex-gallery>
+                        <img class="is-active" src="./miniaturas-vortex/audiovisual-vortex-01.jpg" alt="Fotograma 1 de la producción audiovisual de Vortex" loading="lazy" decoding="async">
+                        <img aria-hidden="true" src="./miniaturas-vortex/audiovisual-vortex-02.jpg" alt="Fotograma 2 de la producción audiovisual de Vortex" loading="lazy" decoding="async">
+                        <img aria-hidden="true" src="./miniaturas-vortex/audiovisual-vortex-03.jpg" alt="Fotograma 3 de la producción audiovisual de Vortex" loading="lazy" decoding="async">
+                    </div>
+                    <div class="controles-galeria-vortex">
+                        <button type="button" data-gallery-prev aria-label="Imagen anterior de Audiovisual Vortex">←</button>
+                        <div class="indicadores-galeria-vortex" role="group" aria-label="Seleccionar foto de Audiovisual Vortex">
+                            <button type="button" data-gallery-slide aria-label="Mostrar foto 1 de Audiovisual Vortex" aria-pressed="true"></button>
+                            <button type="button" data-gallery-slide aria-label="Mostrar foto 2 de Audiovisual Vortex" aria-pressed="false"></button>
+                            <button type="button" data-gallery-slide aria-label="Mostrar foto 3 de Audiovisual Vortex" aria-pressed="false"></button>
+                        </div>
+                        <button type="button" data-gallery-next aria-label="Imagen siguiente de Audiovisual Vortex">→</button>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <a class="wordmark" href="./index.html"><img class="brand-symbol" src="./assest/img/isotipo-skybog.png" alt="" aria-hidden="true">Skybog</a>
+        <p>© 2026 Skybog. Todos los derechos reservados.</p>
+    </footer>
+    <script src="./animaciones.js" defer></script>
+</body>
+</html>

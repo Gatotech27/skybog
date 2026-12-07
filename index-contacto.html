@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <link rel="icon" type="image/png" href="./assest/img/favicon.png">
+    <link rel="stylesheet" href="./estilos.css">
+    <title>Contacto | Skybog – Relentless glory</title>
+</head>
+<body class="site-body">
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-navigation" aria-label="Navegación principal" class="primary-navigation">
+            <a href="./index.html">Inicio</a>
+            <a href="./index-nosotros.html">ADN Skybog</a>
+            <a href="./index-equipo.html">Nuestro equipo</a>
+            <div class="project-nav-item">
+                <button class="project-nav-toggle" type="button" aria-expanded="false" aria-controls="project-navigation-menu">
+                    Proyectos
+                </button>
+                <div class="project-nav-menu" id="project-navigation-menu" hidden>
+                    <a href="./index-proyecto.html">Vortex</a>
+                    <a href="./index-galeria.html">Galería</a>
+                </div>
+            </div>
+            <a href="./index-contacto.html" aria-current="page">Contacto</a>
+        </nav>
+    </header>
+    <main>
+<section id="contacto" class="section contact-section">
+            <div class="brand-cloud-field" data-parallax="0.22" aria-hidden="true">
+                <span class="brand-cloud brand-cloud--1 brand-cloud--gold-1"></span>
+                <span class="brand-cloud brand-cloud--1 brand-cloud--gold-2"></span>
+                <span class="brand-cloud brand-cloud--2 brand-cloud--gold-1"></span>
+                <span class="brand-cloud brand-cloud--2 brand-cloud--gold-2"></span>
+                <span class="brand-cloud brand-cloud--3 brand-cloud--gold-1"></span>
+                <span class="brand-cloud brand-cloud--3 brand-cloud--gold-2"></span>
+                <span class="brand-cloud brand-cloud--4 brand-cloud--gold-1"></span>
+                <span class="brand-cloud brand-cloud--4 brand-cloud--gold-2"></span>
+                <span class="brand-cloud brand-cloud--5 brand-cloud--gold-1"></span>
+                <span class="brand-cloud brand-cloud--5 brand-cloud--gold-2"></span>
+                <span class="brand-cloud brand-cloud--6 brand-cloud--gold-1"></span>
+                <span class="brand-cloud brand-cloud--6 brand-cloud--gold-2"></span>
+            </div>
+            <div class="section-heading">
+                <h2>Contáctanos</h2>
+                <p class="services-tagline">Destina tu proyecto a la gloria.</p>
+            </div>
+            <form>
+                <label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required>
+                <label for="email">Email</label><input id="email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" required>
+                <label for="servicio">¿Qué necesitas?</label><select id="servicio" name="servicio"><option value="">Selecciona un servicio</option><option>Producción audiovisual</option><option>Marketing digital</option><option>Desarrollo web</option><option>Diseño gráfico</option><option>Identidad de marca</option><option>Otro</option></select>
+                <label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tu proyecto" rows="5" required></textarea>
+                <button type="submit">Enviar mensaje <span aria-hidden="true"></span></button>
+            </form>
+            <button class="contact-envelope" type="button" aria-label="Mostrar el reverso de la tarjeta" aria-pressed="false">
+                <span class="contact-envelope-float">
+                    <span class="contact-envelope-card">
+                        <span class="contact-envelope-face contact-envelope-front">
+                            <img src="./assest/img/sobre%20delante.svg" alt="" loading="lazy" decoding="async">
+                        </span>
+                        <span class="contact-envelope-face contact-envelope-back">
+                            <img class="contact-envelope-back-art" src="./assest/img/atras.svg" alt="" loading="lazy" decoding="async">
+                            <img class="contact-envelope-seal" src="./assest/img/sello.svg" alt="" loading="lazy" decoding="async">
+                        </span>
+                    </span>
+                    <span class="contact-envelope-success" role="status" aria-live="polite">¡Mensaje enviado!</span>
+                </span>
+            </button>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <a class="wordmark" href="./index.html"><img class="brand-symbol" src="./assest/img/isotipo-skybog.png" alt="" aria-hidden="true">Skybog</a>
+        <p>© 2026 Skybog. Todos los derechos reservados.</p>
+    </footer>
+    <script src="./animaciones.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="576" height="576" viewBox="0 0 576 576">
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path d="M21.4 267.201 L267.201 21.4 C278.798 9.803 297.602 9.803 309.199 21.4 L555.001 267.201 C566.598 278.798 566.598 297.602 555.001 309.199 L309.199 555.001 C297.602 566.598 278.798 566.598 267.201 555.001 L21.4 309.199 C9.803 297.602 9.803 278.798 21.4 267.201 Z" fill="#003a4d"/>
+      <polygon points="209.841,402.773 217.325,357.158 133.934,287.844 240.133,226.014 248.329,174.34 101.148,258.8 101.148,312.612" fill="#af9b48" stroke="#ffffff" stroke-width="4" stroke-miterlimit="10"/>
+      <polygon points="366.56,173.627 359.076,219.243 442.466,288.557 336.268,350.387 328.072,402.06 475.252,317.601 475.252,263.789" fill="#af9b48" stroke="#ffffff" stroke-width="4" stroke-miterlimit="10"/>
+      <polygon points="287.886,173.627 328.072,173.627 287.886,402.773 248.329,402.773" fill="#af9b48" stroke="#ffffff" stroke-width="4" stroke-miterlimit="10"/>
+    </g>
+  </g>
+</svg>
